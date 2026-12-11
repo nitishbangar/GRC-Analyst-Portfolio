@@ -51,7 +51,7 @@
 |---|---|---|---|---|
 | R-06 | SOC 2 / compliance failure | 20 | Junior GRC Analyst | Write and approve core security policies |
 | R-11 | Too many AWS admins | 20 | CTO | Role-based AWS permissions; quarterly reviews |
-| R-02 | Phishing / stolen passwords | 16 | IT Manager | MFA for all accounts; security training |
+| R-02 | Phishing / stolen passwords | 16 | IT Manager; Junior GRC Analyst | MFA for all accounts; security training |
 | R-05 | Excessive access (no least privilege) | 16 | CTO | Role-based access control |
 | R-15 | No security logging | 16 | IT Manager and CTO | Turn on CloudTrail and M365 audit logs; alerts |
 
