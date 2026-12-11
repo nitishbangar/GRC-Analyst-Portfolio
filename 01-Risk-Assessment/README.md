@@ -59,4 +59,4 @@
 
 1. **Access control is the biggest theme.** 5 of 15 risks come from too much access, missing MFA or no offboarding.
 2. **Cloud security needs attention.** 4 risks are in AWS (open ports, root account, admin rights, single region).
-3. **No policies, plans or monitoring.** Missing policies, no incident response plan would likely fail a SOC 2 audit.
+3. **No policies, plans or monitoring.** Missing policies, no incident response plan and weak logging would likely fail a SOC 2 audit.
